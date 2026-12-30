@@ -1,9 +1,25 @@
 # Usman Ali — Freelance SEO Specialist
-> Freelance SEO specialist based in Okara, Pakistan, providing Local SEO/Google Business Profile, Technical SEO, On-Page SEO, Off-Page SEO, SEO Content Strategy and AI SEO/GEO remotely to businesses in the US, UK, Canada and Australia. Free SEO audit available. No ranking guarantees.
-- Homepage: https://usmanali7348-hub.github.io/
-- Local SEO: https://usmanali7348-hub.github.io/services/local-seo/
-- Technical SEO: https://usmanali7348-hub.github.io/services/technical-seo/
-- AI SEO & GEO: https://usmanali7348-hub.github.io/services/ai-seo-geo/
-- Free SEO Audit: https://usmanali7348-hub.github.io/free-seo-audit/
-- Case Studies: https://usmanali7348-hub.github.io/case-studies/
+> Freelance SEO specialist based in Okara, Pakistan, providing Local SEO/Google Business Profile, Technical SEO, On-Page SEO, Off-Page SEO, SEO Content Strategy and AI SEO/GEO remotely to businesses in the US, UK, Canada and Australia. Free SEO audit available. No ranking guarantees. Custom quote after free audit.
+- /: https://usmanali7348-hub.github.io/
+- /about/: https://usmanali7348-hub.github.io/about/
+- /blog/: https://usmanali7348-hub.github.io/blog/
+- /blog/get-business-recommended-by-chatgpt/: https://usmanali7348-hub.github.io/blog/get-business-recommended-by-chatgpt/
+- /blog/google-business-profile-audit-checklist/: https://usmanali7348-hub.github.io/blog/google-business-profile-audit-checklist/
+- /blog/google-business-profile-not-showing-on-maps/: https://usmanali7348-hub.github.io/blog/google-business-profile-not-showing-on-maps/
+- /blog/local-seo-cost-per-month/: https://usmanali7348-hub.github.io/blog/local-seo-cost-per-month/
+- /blog/seo-freelancer-vs-agency-local-business/: https://usmanali7348-hub.github.io/blog/seo-freelancer-vs-agency-local-business/
+- /case-studies/: https://usmanali7348-hub.github.io/case-studies/
+- /free-google-business-profile-audit/: https://usmanali7348-hub.github.io/free-google-business-profile-audit/
+- /free-seo-audit/: https://usmanali7348-hub.github.io/free-seo-audit/
+- /services/ai-seo-geo/: https://usmanali7348-hub.github.io/services/ai-seo-geo/
+- /services/local-seo-for-physiotherapists/: https://usmanali7348-hub.github.io/services/local-seo-for-physiotherapists/
+- /services/local-seo-for-plumbers/: https://usmanali7348-hub.github.io/services/local-seo-for-plumbers/
+- /services/local-seo-for-roofers/: https://usmanali7348-hub.github.io/services/local-seo-for-roofers/
+- /services/local-seo/: https://usmanali7348-hub.github.io/services/local-seo/
+- /services/off-page-seo/: https://usmanali7348-hub.github.io/services/off-page-seo/
+- /services/on-page-seo/: https://usmanali7348-hub.github.io/services/on-page-seo/
+- /services/seo-consultant-for-local-businesses/: https://usmanali7348-hub.github.io/services/seo-consultant-for-local-businesses/
+- /services/seo-content-strategy/: https://usmanali7348-hub.github.io/services/seo-content-strategy/
+- /services/seo-strategy/: https://usmanali7348-hub.github.io/services/seo-strategy/
+- /services/technical-seo/: https://usmanali7348-hub.github.io/services/technical-seo/
 - Contact: usmanali7348@gmail.com / WhatsApp +92 344 2060164
