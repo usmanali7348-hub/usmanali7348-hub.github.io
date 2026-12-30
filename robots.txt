@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://usmanali7348-hub.github.io/sitemap.xml
